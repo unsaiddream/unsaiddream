@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.png" width="100%" alt="Sanzhar Karaulov">
+  <img src="assets/banner.png" width="100%" alt="Blue halftone engraving of a crowned warrior with a spear">
 </p>
 
 <p align="center">
