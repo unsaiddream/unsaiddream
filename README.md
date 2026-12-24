@@ -3,6 +3,6 @@
 </p>
 
 <p align="center">
-  <a href="https://t.me/unsaiddream"><img src="assets/b-telegram.svg" height="36" alt="Telegram"></a>
-  <a href="https://www.linkedin.com/in/sanzhar-karaulov-35b575321/"><img src="assets/b-linkedin.svg" height="36" alt="LinkedIn"></a>
+  <a href="https://t.me/unsaiddream"><img src="assets/i-telegram.svg" width="44" height="44" alt="Telegram"></a>
+  <a href="https://www.linkedin.com/in/sanzhar-karaulov-35b575321/"><img src="assets/i-linkedin.svg" width="44" height="44" alt="LinkedIn"></a>
 </p>
